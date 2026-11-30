@@ -4,7 +4,7 @@
 body { margin: 0px;
     font-family: sans-serif;
 }
-img { width: 100%;
+img { width: 80%;
     object-fit: cover;
 }
 header {
@@ -17,4 +17,10 @@ nav a {
     margin: 0px 10px;
     text-align: center;
     vertical-align: center;
+}
+.hero-banner {
+    display: flex;
+    margin: 0px 10px;
+    text-align: center;
+    gap: 24px;
 }
