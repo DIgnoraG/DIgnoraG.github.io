@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+#top {
+    text-decoration: underline;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img { 
+    width: 300px;
+    object-fit: cover;
+}
+.single-column {
+    width: 80%;
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right:auto;
+}
+.two-col {
+    display: flex;
+    gap: 50px;
+}
+#sidebar {
+    width: 250px;
+    order: 1;
+}
+#content {
+    flex: 1;
+    order: 2;
+}
+#sidebar ul {
+    list-style-type: none;
+    background-color:rgb(158, 239, 239);
+    border: 1px solid aquamarine;
+    margin: 0px 0px 12px;
+    padding: 0px 12px;
+}
+#sidebar h3 {
+    margin: 24px 0px 0px;
+    background-color: turquoise;
+    padding: 15px;
+    font-size: 1.125rem;
+}
+#sidebar a {
+    color: blue;
+    text-decoration: none;
+}
+#sidebar li {
+    padding: 8px 0px;
+    border-bottom: 1px solid teal;
+}
+#sidebar li:last-child {
+    border: 0px;
+}
+#sidebar a:hover {
+    color: green;
+}
+header {
+    background-color:aquamarine;
+    padding: 25px 0px;
+}
+nav a {
+    color: blue;
+    text-decoration: none;
+    margin: 0px 10px;
+}
+.nav :hover {
+    color: green;
+}
+#list1 {
+    font-weight: bold;
+}
+#list2 {
+    font-weight: bold;
+}
+#list3 {
+    font-weight: bold;
+}
+#list4 {
+    font-weight: bold;
+}
+.btn {
+    background-color: rgb(158, 239, 239);
+    border-radius: 5px;
+    padding: 12px 24px;
+    display: inline-block;
+    box-shadow: 2px 2px 5px #1115;
+    text-decoration: none;
+    color: blue;
+    transition: box-shadow 0.5s;
+}
+.btn:hover {
+    color: green;
+}
