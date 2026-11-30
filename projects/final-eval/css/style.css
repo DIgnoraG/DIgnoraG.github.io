@@ -1,0 +1,60 @@
+* { 
+    box-sizing: border-box;
+}
+body { margin: 0px;
+    font-family: sans-serif;
+    text-align: center;
+}
+img { width: 80%;
+    object-fit: cover;
+}
+.single-column {
+    width: 80%;
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right:auto;
+}
+.centered-hero {
+    background-image: url("../images/football-backdrop.jpg");
+    background-size: cover;
+    height: 150vh;
+    color: blue;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.teams {
+      display: flex;
+    align-items: center;
+    gap: 12px;
+}
+h1, h2, p, h3 {
+    color: orange;
+  -webkit-text-stroke: .25px black;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+                -1px 1px 0 #000, 1px 1px 0 #000;
+}
+p {
+    font-size: larger;
+}
+.btn {
+    border: 1px solid yellow;
+    border-radius: 10px;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+    background-color: red;
+    color: white;
+}
+a.btn.alt {
+    background-color: red;
+    color: white;
+}
+a.btn:hover {
+    background-color: whitesmoke;
+    color: blue;
+}
+a.btn.alt:hover {
+    background-color: whitesmoke;
+    color: red;
+}
