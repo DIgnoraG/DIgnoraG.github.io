@@ -36,7 +36,7 @@ h1, h2, p, h3 {
                 -1px 1px 0 #000, 1px 1px 0 #000;
 }
 p {
-    font-size: 20px;
+    font-weight: larger;
 }
 .btn {
     border: 1px solid yellow;
