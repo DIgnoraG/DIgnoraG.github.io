@@ -1,14 +1,16 @@
 * { 
     box-sizing: border-box;
 }
-body { margin: 0px;
+body { 
+    margin: 0px;
     font-family: sans-serif;
 }
-img { width: 80%;
+img { 
+    width: 100%;
     object-fit: cover;
 }
 header {
-    background-color:  palevioletred;
+    background-color:  #f989a1;
     padding: 25px 0px;
 }
 nav a {
@@ -18,9 +20,52 @@ nav a {
     text-align: center;
     vertical-align: center;
 }
-.hero-banner {
+.magic-side-hero {
     display: flex;
-    margin: 0px 10px;
+    gap: 115px;
+}
+h1 {
+    margin: 10px 0px 0px;
+    margin-top: 60%;
+    font-size: 50px;
     text-align: center;
-    gap: 24px;
+}
+#french {
+    font-style: italic;
+    font-weight: lighter;
+}
+#mission {
+    background-image: url("../images/baked-with-love.jpg");
+    background-size: cover;
+    height: 200vh;
+    max-width: 1080px;
+    align-items: center;
+    text-align: center;
+}
+.btn {
+    background-color: white;
+    padding: 12px 24px;
+    box-shadow: 2px 2px 5px #1115;
+    text-decoration: none;
+    color: #111;
+    transition: box-shadow 0.5s;
+}
+#mission .btn {
+    display: inline-block;
+}
+.content {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0px auto;
+}
+.content .btn {
+    font-size: 26px;
+}
+.pastries-vertical-gallery {
+    columns: 3 auto;
+    column-gap: 24px;
+    margin-top: 24px;
+}
+.pastries-vertical-gallery img {
+    margin-bottom: 24px;
 }
